@@ -734,8 +734,17 @@ export default function Home() {
 
       <footer className="bg-white border-t border-neutral-200 py-10 mt-auto">
         <div className="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-neutral-500">
-          <div className="flex items-center gap-2"><span className="font-bold text-neutral-950">LukiJob</span><span>·</span><span>Â© 2026 Todos los derechos reservados.</span></div>
-          <p className="text-xs text-neutral-400">Directorio de carreras y vinculación directa con empresas.</p>
+          <div className="flex items-center gap-2">
+            <span className="font-bold text-neutral-950">LukiJob</span>
+            <span>·</span>
+            <span>© 2026 Todos los derechos reservados.</span>
+          </div>
+          <span className="font-bold tracking-widest text-neutral-900 uppercase">
+            BRUNO BERRIEL
+          </span>
+          <p className="text-xs text-neutral-400">
+            Directorio de carreras y vinculación directa con empresas.
+          </p>
         </div>
       </footer>
     </div>
