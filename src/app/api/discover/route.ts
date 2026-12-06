@@ -223,7 +223,7 @@ Reglas estrictas:
 7. keySkills debe listar entre 3 y 5 habilidades o tecnologías clave alineadas al perfil.`;
 
     const response = await ai.models.generateContent({
-      model:"gemini-2.5-flash"
+      model: "gemini-2.5-flash",
       contents: prompt,
       config: {
         responseMimeType: "application/json",
