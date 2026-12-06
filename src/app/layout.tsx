@@ -1,7 +1,7 @@
 ﻿import type { Metadata } from "next";
 import { Plus_Jakarta_Sans, Bitter } from "next/font/google";
 import "./globals.css";
-
+import { Analytics } from "@vercel/analytics/next";
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
   variable: "--font-jakarta",
@@ -28,6 +28,8 @@ export default function RootLayout({
     <html lang="es" className={`${jakarta.variable} ${bitter.variable}`}>
       <body className="font-sans antialiased bg-white text-neutral-900">
         {children}
+        <Analytics/>
+        
       </body>
     </html>
   );
